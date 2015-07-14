@@ -10,9 +10,11 @@ GeoTabulaDB is a library to get geojson files from queries to different geodatab
 `$ npm install terraformer-wkt-parser`  
 
 **Example**
-    `var geo = require('geotabuladb');
-     geo.setCredentials({
-     });`
+```
+var geo = require('geotabuladb');
+geo.setCredentials({
+});
+```
 
 
 
