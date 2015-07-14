@@ -13,7 +13,22 @@ GeoTabulaDB is a library to get geojson files from queries to different geodatab
 ```
 var geo = require('geotabuladb');
 geo.setCredentials({
+    type: 'mysql',
+    host: 'localhost',
+    user: 'USER',
+    password: 'PASSWORD',
+    database: 'DATABASE_NAME'
 });
+geo.connectToDb();
+geo.geoQuery({
+	geometry : 'COLUMN_WITH_GEOMETRY',
+	tableName : 'TABLE_NAME',
+	properties : 'all'
+        }, function(json) {
+	     console.log(json);
+        });
+});
+geo.endConnection();
 ```
 
 
