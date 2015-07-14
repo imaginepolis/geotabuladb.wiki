@@ -28,9 +28,9 @@ geo.geoQuery({
 	geometry : 'COLUMN_WITH_GEOMETRY',
 	tableName : 'TABLE_NAME',
 	properties : 'all'
-        }, function(json) {
-	     console.log(json);
-        });
+}, function(json) {
+	console.log(json);
+});
 });
 geo.endConnection();
 ```
