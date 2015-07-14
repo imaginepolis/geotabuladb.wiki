@@ -34,6 +34,20 @@ geo.geoQuery({
 geo.endConnection();
 ```
 
+**Credentials** 
+To create a connection, first a user must set the credentials. The method `setCredentials()` receives as parameter an object with the credentials:  
+* type: type of database. ('mysql', postgis')
+* host: address of the host
+* user: user
+* password: password for the user
+* database: database name  
+
+
+**Queries**  
+GeoTabulaDB can add the properties for each feature inside the geojson in three different ways:  
+1. 'none': It only exports the geometry
+2. 'all': It brings all the properties
+3. ['prop1', 'prop2', ...] : 
 
 
 
