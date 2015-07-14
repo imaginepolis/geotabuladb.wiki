@@ -3,7 +3,7 @@ Welcome to the geotabuladb wiki!
 GeoTabulaDB is a library to get geojson files from queries to different geodatabases. Currently, geotabuladb supports mysql. A postgres connection is being developed. The resulting geojson can have only the geometry, all properties or a subset of properties from the database. 
 
 **Usage**  
-To use it, please clone the github repository and install dependencies.
+To use it, please clone the github repository and install dependencies.  
 [mysql](https://www.npmjs.com/package/mysql)  
 [pg](https://www.npmjs.com/package/pg)  
 [terraformer-wkt-parser](https://www.npmjs.com/package/terraformer-wkt-parser)  
