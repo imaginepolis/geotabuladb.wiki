@@ -47,7 +47,7 @@ To create a connection, first a user must set the credentials. The method `setCr
 For a simple query, the method `geoQuery()` receives an object with the following keys:
 * geometry: name of the column that has the geometry
 * tableName: name of the table inside the database
-* properties: the properties that will be added to the geojson ('none', 'all', array). 
+* properties: the properties that will be added to the geojson ('none', 'all', array). If an array is provided, the geojson will have only the properties set inside the array
 
 
 
