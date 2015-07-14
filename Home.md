@@ -31,7 +31,6 @@ geo.geoQuery({
 }, function(json) {
 	console.log(json);
 });
-});
 geo.endConnection();
 ```
 
