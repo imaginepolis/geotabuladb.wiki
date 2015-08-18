@@ -1,16 +1,17 @@
-Welcome to the geotabuladb wiki!
+**Welcome to the geotabuladb wiki!**
 
-GeoTabulaDB is a library to get geojson files from queries to different geodatabases. Currently, geotabuladb supports mysql. A postgres connection is being developed. The resulting geojson can have only the geometry, all properties or a subset of properties from the database. 
+GeoTabulaDB is a library to get geojson files from queries to different geodatabases. Currently, geotabuladb supports MySQL and PostgreSQL. The resulting geojson can have only geometry or geometry plus all properties or a subset of properties from the database. 
 
 **Usage**  
-To use it, please clone the github repository and install dependencies.  
-[mysql](https://www.npmjs.com/package/mysql)  
-[pg](https://www.npmjs.com/package/pg)  
-[terraformer-wkt-parser](https://www.npmjs.com/package/terraformer-wkt-parser)  
+Create a folder to hold the project and initialize it.
 ```
-$ npm install mysql
-$ npm install pg
-$ npm install terraformer-wkt-parser
+$ mkdir my_project
+$ cd my_proyect
+$ npm init
+```
+Install the library from npm
+```
+$ npm install geotabuladb
 ```
 
 **Example**
@@ -31,7 +32,6 @@ geo.geoQuery({
 }, function(json) {
 	console.log(json);
 });
-geo.endConnection();
 ```
 
 **Credentials**  
@@ -45,9 +45,8 @@ To create a connection, first a user must set the credentials. The method `setCr
 
 **Queries**  
 For a simple query, the method `geoQuery()` receives an object with the following keys:
-* geometry: name of the column that has the geometry
 * tableName: name of the table inside the database
+* geometry: name of the column that has the geometry
 * properties: the properties that will be added to the geojson ('none', 'all', array). If an array is provided, the geojson will have only the properties set inside the array
-
 
 
