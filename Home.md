@@ -16,6 +16,9 @@ sudo apt-get install postgresql postgresql-contrib postgresql-client pgadmin3
 sudo apt-get install postgis postgresql-9.3-postgis-scripts
 # NodeJS
 sudo apt-get install nodejs npm
+
+# Change postgres auth method
+sudo sed -i 's&local   all             all                                     peer&local   all             all                                     md5&g' /etc/postgresql/9.3/main/pg_hba.conf
 ```
 ### Fedora 22
 ```
