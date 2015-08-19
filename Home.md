@@ -1,6 +1,6 @@
-**Welcome to the geotabuladb wiki!**
-GeoTabulaDB
-===========
+
+Welcome to the GeoTabulaDB wiki!
+================================
 
 GeoTabulaDb is a simple library to connect to a geodatabase and get geojson for displaying in a web page. 
 
