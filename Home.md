@@ -1,5 +1,4 @@
 **Welcome to the geotabuladb wiki!**
-# geotabuladb
 GeoTabulaDB
 ===========
 
