@@ -19,6 +19,7 @@ sudo apt-get install nodejs npm
 
 # Change postgres auth method
 sudo sed -i 's&local   all             all                                     peer&local   all             all                                     md5&g' /etc/postgresql/9.3/main/pg_hba.conf
+sudo service postgresql restart
 ```
 ### Fedora 22
 ```
