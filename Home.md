@@ -20,9 +20,10 @@ sudo apt-get install nodejs npm
 ### Fedora 22
 ```
 # Postgres
-ToDo
+sudo yum install postgresql
+sudo yum install postgis
 # NodeJS
-ToDo
+sudo yum install nodejs
 ```
 ### Mac OSX 10.x
 ```
@@ -41,24 +42,6 @@ psql -h localhost -U geotabula geotabula
 createdb -O geotabula geotabula
 psql -c "CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology;" geotabula
 ```
-# Project Setup
-## Prerequisites
-```
-### Create project folder
-mkdir -p [pathToProjectFolder]
-cd [pathToProjectFolder]
-### Install NodeJS Modules
-npm install geotabula express socket.io terraformer terraformer-wkt-parser
-```
-## Project Template
-A basic NodeJS application has two files and two folders:
-- *index.js:* This file contains the NodeJS code that runs in the server.
-- *index.html:* This is the html file served to the client.
-- *public folder:* The files in this folder are available to the client. This is the place to put client-side JavaScript and CSS files.
-- *node_modules folder:* This folder contains the NodeJS npm installed modules.
-
-
-
 
 ## Release History
 * 0.0.1 Initial Release
